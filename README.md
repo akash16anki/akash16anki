@@ -1,16 +1,34 @@
-## Hi there 👋
+## Hi there, I'm Akash 👋
 
-<!--
-**akash16anki/akash16anki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Currently pursuing **Bachelor of Computer Applications (BCA)**  
+💻 Passionate about **Web Development & Problem Solving**  
+🚀 Exploring **Angular, HTML, CSS, C, and C++**  
+🔍 Interested in **AI + Web Development** and **Entrepreneurship**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- **Frontend:** HTML, CSS (Flexbox, Grid), Angular  
+- **Programming:** C, C++  
+- **Other Skills:** Debugging, npm package management, test case validation  
+
+---
+
+### 🎯 Goals
+- Build a strong portfolio with real-world projects  
+- Land internships/freelance opportunities before graduation  
+- Master Data Structures & Algorithms for competitive coding  
+
+---
+
+### 📊 GitHub Stats
+![Akash's GitHub stats](https://github-readme-stats.vercel.app/api?username=akash16anki&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akash16anki&layout=compact&theme=radical)
+
+---
+
+### 📫 Connect with Me
+- [LinkedIn](https://linkedin.com/in/your-profile)  
+- [Portfolio](https://your-portfolio-link.com)  
+- [Email](mailto:your-email@example.com)
