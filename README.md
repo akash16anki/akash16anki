@@ -1,15 +1,15 @@
 ## Hi there, I'm Akash 👋
 
-🎓 Currently pursuing **Bachelor of Computer Applications (BCA)**  
+🎓 completed BCA in 2026 with 8.55 CGPA **Bachelor of Computer Applications (BCA)**  
 💻 Passionate about **Web Development & Problem Solving**  
-🚀 Exploring **Angular, HTML, CSS, C, and C++**  
+🚀 Exploring ** HTML, CSS, javascript , react, MySql,C, C++, java , springboot and spring Ai **  
 🔍 Interested in **AI + Web Development** and **Entrepreneurship**  
 
 ---
 
 ### 🛠️ Tech Stack
-- **Frontend:** HTML, CSS (Flexbox, Grid), Javascript , react   
-- **Programming:** C, C++ , DSA
+- **Frontend:** HTML, CSS (Flexbox, Grid), Javascript , react , springboot , springAi   
+- **Programming:** C, C++ , java , DSA
 - **Other Skills:** Debugging, npm package management, test case validation  
 
 ---
